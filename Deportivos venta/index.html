@@ -1,0 +1,140 @@
+<!DOCTYPE html> 
+<html>
+
+<head> 
+<meta charset="UTF-8"> 
+<meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+<title>Venta de deportivos</title> 
+
+<style> 
+
+body{ 
+    font-family: Arial, sans-serif;
+    margin: 0; 
+    background-color: #f0f3f7; 
+
+header{ 
+    background-image: url("logo1.png"); 
+    background-size:cover; 
+    background-position: center; 
+    color:yellow; 
+    text-align:center; 
+    padding: 40px 40px; 
+}
+nav{ 
+    background-color: black; 
+    text-align: left; 
+}
+
+nav a{ 
+    color: white; 
+    text-decoration: none; 
+    padding: 15px; 
+    display: inline-block; 
+}
+
+nav a:hover{ 
+    background-color: yellow; 
+    color: black; 
+}
+.dropdown{ 
+    display: inline-block;
+    position: relative; 
+}
+
+.dropdown-content{
+    display: none;
+    position: absolute; 
+    background-color: gray; 
+}
+
+.dropdown-content a{ 
+    display: block; 
+}
+
+.dropdown:hover .dropdown-content{ 
+    display: block; 
+}
+.contenedor{ 
+    display: flex; 
+    padding: 20px; 
+}
+
+main{ 
+    width: 70%; 
+}
+
+aside{ 
+    width: 30%; 
+    text-align: center; 
+}
+
+aside img{ 
+    width: 120px; 
+    height: 120px; 
+    border-radius: 50%; 
+    display: block; 
+    margin: 15px auto; 
+}
+footer{ 
+    background-color: black;
+    color: white;
+    text-align: center; 
+    padding: 15px; 
+}
+
+</style> 
+</head> 
+
+<body> 
+
+<header> 
+    <h1>Venta de Deportivos</h1> 
+    <h3>Lo mejor de la región</h3> 
+</header>
+
+<nav> 
+    <a href="#">Coches</a> 
+    <a href="#">Refacciones</a> 
+
+    <div class="dropdown"> 
+        <a href="#">Motos</a> 
+        <div class="dropdown-content"> 
+            <a href="#">Yamaha</a> 
+            <a href="#">Italika</a> 
+        </div>
+    </div>
+
+    <a href="#">Otros</a> 
+    <a href="#">Acerca de</a> 
+</nav>
+
+<div class="contenedor"> 
+
+    <main> 
+        <h2>Bienvenidos</h2> 
+        Bienvenidos a nuestro sitio web de autos deportivos. Aquí encontrarás información sobre algunos de los mejores coches del mundo, como Ferrari, Lamborghini, Porsche y McLaren. Nos especializamos en mostrar vehículos rápidos, elegantes y de alto rendimiento. Nuestro objetivo es compartir la pasión por los autos deportivos y ofrecer información sobre sus características, diseño y potencia. Gracias por visitar nuestro sitio y esperamos que disfrutes explorando estos increíbles coches. 🏎️🔥
+        <br><br><hr>
+        En nuestro sitio podrás conocer más sobre diferentes modelos de autos deportivos, sus características, velocidad y diseño. Nos apasiona el mundo de los automóviles y queremos compartir información sobre vehículos exclusivos que destacan por su potencia, tecnología y estilo. Explora nuestras secciones y descubre más sobre estos increíbles coches deportivos. Gracias por visitar nuestra página.
+    </main>
+
+    <aside> 
+        <h3>Ferrari</h3>
+        <img src="ferrari.jpeg"> 
+
+        <h3>Lamborghini</h3>
+        <img src="lambo.jpeg">
+
+        <h3>Porsche</h3>
+        <img src="porsche.jpeg">
+    </aside>
+
+</div>
+
+<footer> 
+    <p>Gracias por su preferencia, seguimos avanzando...</p>
+    <p>Calle 20 x 25 Tixméhuac, Yucatán</p>
+</footer>
+
+</body> 
+</html> 
