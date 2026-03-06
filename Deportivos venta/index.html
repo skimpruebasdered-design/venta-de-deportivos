@@ -1,140 +1,153 @@
-<!DOCTYPE html> 
-<html>
+<!DOCTYPE html> <!-- Indica que estamos usando HTML5 -->
+<html lang="es"> <!-- Inicio del documento HTML y especifica que está en español -->
 
-<head> 
-<meta charset="UTF-8"> 
-<meta name="viewport" content="width=device-width, initial-scale=1.0"> 
-<title>Venta de deportivos</title> 
+<head> <!-- Inicio de la parte de configuración -->
+<meta charset="UTF-8"> <!-- Permite usar acentos y caracteres especiales -->
+<meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Hace que funcione bien en celular -->
+<title>Refaccionaria La Única</title> <!-- Título que aparece en la pestaña del navegador -->
 
-<style> 
+<style> /* Inicio de estilos CSS */
 
-body{ 
-    font-family: Arial, sans-serif;
-    margin: 0; 
-    background-color: #f0f3f7; 
-
-header{ 
-    background-image: url("logo1.png"); 
-    background-size:cover; 
-    background-position: center; 
-    color:yellow; 
-    text-align:center; 
-    padding: 40px 40px; 
-}
-nav{ 
-    background-color: black; 
-    text-align: left; 
+/* ===== ESTILO GENERAL ===== */
+body{ /* Aplica estilo a todo el cuerpo de la página */
+    font-family: Arial, sans-serif; /* Cambia el tipo de letra */
+    margin: 0; /* Quita el margen que agrega el navegador por defecto */
+    background-color: antiquewhite; /* Color del Fondo de Todo el cuerpo */
 }
 
-nav a{ 
-    color: white; 
-    text-decoration: none; 
-    padding: 15px; 
-    display: inline-block; 
+/* ===== ENCABEZADO ===== */
+header{ /* Estilo del encabezado */
+    background-image: url("bannerbici.webp"); /* Imagen de fondo */
+    background-size:cover; /* Ajusta la imagen al tamaño del encabezado */
+    background-position: center; /* Centra la imagen */
+    color:blue; /* Color del texto */
+    text-align:center; /* Centra el texto */
+    padding: 40px 40px; /* Espacio interno arriba/abajo y lados */
 }
 
-nav a:hover{ 
-    background-color: yellow; 
-    color: black; 
-}
-.dropdown{ 
-    display: inline-block;
-    position: relative; 
+/* ===== MENÚ ===== */
+nav{ /* Barra de navegación */
+    background-color: black; /* Fondo negro */
+    text-align: left; /* coloca a  la Izquierda los enlaces */
 }
 
-.dropdown-content{
-    display: none;
-    position: absolute; 
-    background-color: gray; 
+nav a{ /* Estilo de los enlaces del menú */
+    color: white; /* Color del texto */
+    text-decoration: none; /* Quita el subrayado */
+    padding: 15px; /* Espacio interno */
+    display: inline-block; /* Permite aplicar padding correctamente */
 }
 
-.dropdown-content a{ 
-    display: block; 
+nav a:hover{ /* Cuando pasamos el mouse */
+    background-color: orange; /* Cambia fondo */
+    color: black; /* Cambia color del texto */
 }
 
-.dropdown:hover .dropdown-content{ 
-    display: block; 
-}
-.contenedor{ 
-    display: flex; 
-    padding: 20px; 
+/* ===== SUBMENÚ ===== */
+.dropdown{ /* Contenedor del menú desplegable */
+    display: inline-block; /* Permite que esté en línea */
+    position: relative; /* Necesario para posicionar el submenú */
 }
 
-main{ 
-    width: 70%; 
+.dropdown-content{ /* Submenú oculto */
+    display: none; /* Oculto por defecto */
+    position: absolute; /* Se posiciona debajo */
+    background-color: gray; /* Fondo gris */
 }
 
-aside{ 
-    width: 30%; 
-    text-align: center; 
+.dropdown-content a{ /* Enlaces del submenú */
+    display: block; /* Uno debajo del otro */
 }
 
-aside img{ 
-    width: 120px; 
-    height: 120px; 
-    border-radius: 50%; 
-    display: block; 
-    margin: 15px auto; 
-}
-footer{ 
-    background-color: black;
-    color: white;
-    text-align: center; 
-    padding: 15px; 
+.dropdown:hover .dropdown-content{ /* Cuando pasamos el mouse */
+    display: block; /* Se muestra el submenú */
 }
 
-</style> 
-</head> 
+/* ===== CONTENIDO PRINCIPAL ===== */
+.contenedor{ /* Contenedor general */
+    display: flex; /* Coloca elementos uno al lado del otro */
+    padding: 20px; /* Espacio interno */
+}
 
-<body> 
+main{ /* Parte principal */
+    width: 70%; /* Ocupa 70% del espacio */
+}
 
-<header> 
-    <h1>Venta de Deportivos</h1> 
-    <h3>Lo mejor de la región</h3> 
+aside{ /* Barra lateral */
+    width: 30%; /* Ocupa 30% del espacio */
+    text-align: center; /* Centra el contenido */
+}
+
+aside img{ /* Imágenes de la barra lateral */
+    width: 120px; /* Ancho */
+    height: 120px; /* Alto */
+    border-radius: 50%; /* Hace la imagen circular */
+    display: block; /* Hace que esté en su propia línea */
+    margin: 15px auto; /* Espacio y centrado */
+}
+
+/* ===== PIE DE PÁGINA ===== */
+footer{ /* Estilo del pie de página */
+    background-color: black; /* Fondo negro */
+    color: white; /* Texto blanco */
+    text-align: center; /* Centra texto */
+    padding: 15px; /* Espacio interno */
+}
+
+</style> <!-- Fin de estilos -->
+</head> <!-- Fin de la parte de configuración -->
+
+<body> <!-- Inicio del contenido visible -->
+
+<header> <!-- Encabezado -->
+    <h1>Refaccionaria La Única</h1> <!-- Nombre del negocio -->
+    <h3>El mejor surtido de la región</h3> <!-- Eslogan -->
 </header>
 
-<nav> 
-    <a href="#">Coches</a> 
-    <a href="#">Refacciones</a> 
+<nav> <!-- Menú de navegación -->
+    <a href="#">Bicicletas</a> <!-- Opción del menú -->
+    <a href="#">Triciclos</a> <!-- Opción del menú -->
 
-    <div class="dropdown"> 
-        <a href="#">Motos</a> 
-        <div class="dropdown-content"> 
-            <a href="#">Yamaha</a> 
-            <a href="#">Italika</a> 
+    <div class="dropdown"> <!-- Menú desplegable -->
+        <a href="#">Motos</a> <!-- Opción principal -->
+        <div class="dropdown-content"> <!-- Submenú -->
+            <a href="#">Yamaha</a> <!-- Subopción -->
+            <a href="#">Italika</a> <!-- Subopción -->
         </div>
     </div>
 
-    <a href="#">Otros</a> 
-    <a href="#">Acerca de</a> 
+    <a href="#">Otros</a> <!-- Opción del menú -->
+    <a href="#">Acerca de</a> <!-- Opción del menú -->
 </nav>
 
-<div class="contenedor"> 
+<div class="contenedor"> <!-- Contenedor principal -->
 
-    <main> 
-        <h2>Bienvenidos</h2> 
-        Bienvenidos a nuestro sitio web de autos deportivos. Aquí encontrarás información sobre algunos de los mejores coches del mundo, como Ferrari, Lamborghini, Porsche y McLaren. Nos especializamos en mostrar vehículos rápidos, elegantes y de alto rendimiento. Nuestro objetivo es compartir la pasión por los autos deportivos y ofrecer información sobre sus características, diseño y potencia. Gracias por visitar nuestro sitio y esperamos que disfrutes explorando estos increíbles coches. 🏎️🔥
-        <br><br><hr>
-        En nuestro sitio podrás conocer más sobre diferentes modelos de autos deportivos, sus características, velocidad y diseño. Nos apasiona el mundo de los automóviles y queremos compartir información sobre vehículos exclusivos que destacan por su potencia, tecnología y estilo. Explora nuestras secciones y descubre más sobre estos increíbles coches deportivos. Gracias por visitar nuestra página.
+    <main> <!-- Sección principal -->
+        <h2>Bienvenidos</h2> <!-- Título -->
+        <p>Somos una refaccionaria especializada en bicicletas, triciclos y motocicletas.</p>
+        <p>Contamos con piezas para Yamaha e Italika, ofreciendo calidad y buen precio.</p>
+        <br><br><hr>                  <!--Agregamos espacios y la barra horizontal-->
+        <p> Contamos con Garantía y Personal calificado para el cuidado de sus equipos</p>
+        <p>Visitenos y no se arrepentirá.....</p>
     </main>
 
-    <aside> 
-        <h3>Ferrari</h3>
-        <img src="ferrari.jpeg"> 
+    <aside> <!-- Barra lateral -->
+        <h3>Motos</h3>
+        <img src="moto.png"> <!--Agregamos las imagenes de la barra lateral-->
 
-        <h3>Lamborghini</h3>
-        <img src="lambo.jpeg">
+        <h3>Bicicletas</h3>
+        <img src="bici.jpg">
 
-        <h3>Porsche</h3>
-        <img src="porsche.jpeg">
+        <h3>Refacciones</h3>
+        <img src="refacc.jpg">
     </aside>
 
 </div>
 
-<footer> 
+<footer> <!-- Pie de página -->
     <p>Gracias por su preferencia, seguimos avanzando...</p>
     <p>Calle 20 x 25 Tixméhuac, Yucatán</p>
 </footer>
 
-</body> 
-</html> 
+</body> <!-- Fin del contenido visible -->
+</html> <!-- Fin del documento -->
